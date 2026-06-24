@@ -1,0 +1,24 @@
+[
+  {
+    "mode": "isolation_forest",
+    "runtime_s": 237.08505260001402,
+    "change_pct": 6.4750441746535365,
+    "components": 123,
+    "median_component_px": 144.0,
+    "p90_component_px": 3561.399999999999,
+    "separation_ratio": 3.4664337635040283,
+    "fragmentation": 18.9960064651721,
+    "quality_score": 0.8627481645769691
+  },
+  {
+    "mode": "example_change_detection",
+    "runtime_s": 106.03867679997347,
+    "change_pct": 1.1652526909952574,
+    "components": 71,
+    "median_component_px": 155.0,
+    "p90_component_px": 1248.0,
+    "separation_ratio": 7.002134799957275,
+    "fragmentation": 60.930937656466924,
+    "quality_score": 0.5709549026897861
+  }
+]

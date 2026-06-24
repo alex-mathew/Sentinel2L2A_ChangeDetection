@@ -1,0 +1,20 @@
+numpy
+rasterio
+scipy
+scikit-image
+scikit-learn
+matplotlib
+opencv-python
+ipykernel
+jupyter
+notebook
+
+# --------------------- IMP --------------------------
+# Optional spatial database support
+# SpatiaLite itself is a native SQLite extension which needs to be installed seperately
+# I have designed it such that it is not a hard dependency, so you can still run the code without it
+# Runtime behavior:
+# - If SpatiaLite loads successfully: writes spatial `geometry` (MULTIPOLYGON column)
+# - If SpatiaLite cannot be loaded: falls back to standard SQLite and writes
+#   `geometry_geojson_4326` (STRING column containing GeoJSON reprojected to EPSG:4326)
+# ----------------------------------------------------
